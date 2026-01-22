@@ -21,6 +21,11 @@ Official brand assets for Cronos402 - the first MCP payment gateway built exclus
 
 - **`import-animation.gif`** - Import flow animation (122KB)
 
+### Architecture Diagrams
+
+- **`architecture.svg`** - Architecture diagram (vector format)
+- **`architecture.png`** - Architecture diagram (high-res raster, 357KB)
+
 ### Favicons & Icons
 
 - **`favicon.ico`** - Multi-size favicon (16x16, 32x32, 48x48)
@@ -69,6 +74,7 @@ The Cronos402 brand uses colors that complement the Cronos blockchain identity w
 | Symbol (light/dark) | SVG | Vector | ~1.3KB | App icons, favicons |
 | Brand banner | SVG/PNG | Variable | 9KB/55KB | Social media, headers |
 | Cover | SVG | Vector | 3.7KB | Documentation cover |
+| Architecture diagram | SVG/PNG | 1400x600px | 13KB/357KB | Technical documentation |
 | Import animation | GIF | Variable | 122KB | Feature demonstrations |
 | Favicon | ICO | 16/32/48px | 15KB | Browser tabs |
 | Apple touch icon | PNG | 180x180px | 27KB | iOS home screen |

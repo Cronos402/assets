@@ -1,0 +1,207 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGradient" x1="0" y1="0" x2="1600" y2="900" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#001233"/>
+      <stop offset="50%" stop-color="#002D74"/>
+      <stop offset="100%" stop-color="#001D4A"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(255,255,255,0.03)" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="cardGradient" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.08)"/>
+      <stop offset="100%" stop-color="rgba(255,255,255,0.05)"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="4" orient="auto">
+      <path d="M0 0 L12 4 L0 8 L3 4 Z" fill="#00D4FF"/>
+    </marker>
+    <marker id="arrowGray" markerWidth="12" markerHeight="12" refX="10" refY="4" orient="auto">
+      <path d="M0 0 L12 4 L0 8 L3 4 Z" fill="rgba(255,255,255,0.3)"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1600" height="900" fill="url(#bgGradient)"/>
+  <rect width="1600" height="900" fill="url(#grid)"/>
+
+  <!-- Title Section -->
+  <g transform="translate(800, 60)">
+    <text x="0" y="0" font-family="system-ui, -apple-system, sans-serif" font-size="36" font-weight="700" fill="#FFFFFF" text-anchor="middle">Cronos402 Architecture</text>
+    <text x="0" y="35" font-family="system-ui, -apple-system, sans-serif" font-size="16" fill="#AAAAAA" text-anchor="middle">Payment infrastructure for MCP servers on Cronos blockchain</text>
+  </g>
+
+  <!-- ROW 1: Users (y=140) -->
+  <g id="users-row">
+    <!-- Developers -->
+    <g transform="translate(300, 140)">
+      <rect x="0" y="0" width="240" height="100" rx="16" fill="url(#cardGradient)" stroke="#00D4FF" stroke-width="2"/>
+      <circle cx="50" cy="50" r="25" stroke="#00D4FF" stroke-width="2" fill="rgba(0,212,255,0.1)"/>
+      <path d="M40 45 L60 45 M50 45 L50 55 M42 55 L58 55" stroke="#00D4FF" stroke-width="2.5" stroke-linecap="round"/>
+      <text x="145" y="45" font-family="system-ui" font-size="20" font-weight="600" fill="#FFFFFF" text-anchor="middle">Developers</text>
+      <text x="145" y="70" font-family="system-ui" font-size="13" fill="#AAAAAA" text-anchor="middle">Build paid services</text>
+    </g>
+
+    <!-- AI Agents -->
+    <g transform="translate(1060, 140)">
+      <rect x="0" y="0" width="240" height="100" rx="16" fill="url(#cardGradient)" stroke="#00D4FF" stroke-width="2"/>
+      <circle cx="50" cy="50" r="25" stroke="#00D4FF" stroke-width="2" fill="rgba(0,212,255,0.1)"/>
+      <path d="M40 45 L45 50 L40 55 M60 45 L55 50 L60 55 M47 42 L53 58" stroke="#00D4FF" stroke-width="2.5" stroke-linecap="round"/>
+      <text x="145" y="45" font-family="system-ui" font-size="20" font-weight="600" fill="#FFFFFF" text-anchor="middle">AI Agents</text>
+      <text x="145" y="70" font-family="system-ui" font-size="13" fill="#AAAAAA" text-anchor="middle">Consume services</text>
+    </g>
+  </g>
+
+  <!-- Arrows: Users to Tools -->
+  <path d="M420 240 L420 290" stroke="#00D4FF" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M1180 240 L1180 290" stroke="#00D4FF" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- ROW 2: Developer Tools (y=300) -->
+  <g id="tools-row">
+    <!-- SDK -->
+    <g transform="translate(300, 300)">
+      <rect x="0" y="0" width="240" height="100" rx="16" fill="url(#cardGradient)" stroke="rgba(255,255,255,0.2)" stroke-width="1.5"/>
+      <rect x="30" y="30" width="40" height="35" rx="6" stroke="#00D4FF" stroke-width="2" fill="none"/>
+      <path d="M35 42 L65 42" stroke="#00D4FF" stroke-width="2"/>
+      <path d="M50 30 L50 42" stroke="#00D4FF" stroke-width="2"/>
+      <text x="145" y="45" font-family="system-ui" font-size="18" font-weight="600" fill="#FFFFFF" text-anchor="middle">SDK</text>
+      <text x="145" y="70" font-family="system-ui" font-size="12" fill="#AAAAAA" text-anchor="middle">npm install cronos402</text>
+    </g>
+
+    <!-- CLI -->
+    <g transform="translate(1060, 300)">
+      <rect x="0" y="0" width="240" height="100" rx="16" fill="url(#cardGradient)" stroke="rgba(255,255,255,0.2)" stroke-width="1.5"/>
+      <rect x="30" y="32" width="40" height="30" rx="4" stroke="#00D4FF" stroke-width="2" fill="none"/>
+      <path d="M38 42 L48 50 L38 58" stroke="#00D4FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <path d="M52 58 L62 58" stroke="#00D4FF" stroke-width="2" stroke-linecap="round"/>
+      <text x="145" y="45" font-family="system-ui" font-size="18" font-weight="600" fill="#FFFFFF" text-anchor="middle">CLI</text>
+      <text x="145" y="70" font-family="system-ui" font-size="12" fill="#AAAAAA" text-anchor="middle">npx cronos402</text>
+    </g>
+  </g>
+
+  <!-- Arrows: Tools to Core -->
+  <path d="M420 400 L420 470" stroke="#00D4FF" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M1180 400 L1180 470" stroke="#00D4FF" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- ROW 3: Core Infrastructure (y=480) -->
+  <g id="core-row">
+    <!-- Core Infrastructure Label -->
+    <text x="800" y="460" font-family="system-ui" font-size="14" font-weight="600" fill="#00D4FF" text-anchor="middle" letter-spacing="2">CORE INFRASTRUCTURE</text>
+
+    <!-- Gateway -->
+    <g transform="translate(120, 480)">
+      <rect x="0" y="0" width="280" height="120" rx="16" fill="url(#cardGradient)" stroke="rgba(255,255,255,0.2)" stroke-width="1.5"/>
+      <rect x="30" y="35" width="45" height="50" rx="6" stroke="#00D4FF" stroke-width="2" fill="none"/>
+      <path d="M42 50 L63 50 M52.5 35 L52.5 50" stroke="#00D4FF" stroke-width="2"/>
+      <circle cx="52.5" cy="68" r="8" stroke="#00D4FF" stroke-width="1.5" fill="none"/>
+      <text x="175" y="50" font-family="system-ui" font-size="18" font-weight="600" fill="#FFFFFF" text-anchor="middle">Gateway</text>
+      <text x="175" y="75" font-family="system-ui" font-size="12" fill="#AAAAAA" text-anchor="middle">x402 payment proxy</text>
+      <text x="175" y="100" font-family="system-ui" font-size="11" fill="#00D4FF" text-anchor="middle">gateway.cronos402.dev</text>
+    </g>
+
+    <!-- MCP Server (Center - Emphasized) -->
+    <g transform="translate(560, 480)">
+      <rect x="0" y="0" width="280" height="120" rx="16" fill="rgba(0,212,255,0.1)" stroke="#00D4FF" stroke-width="2.5" filter="url(#glow)"/>
+      <circle cx="55" cy="60" r="28" stroke="#00D4FF" stroke-width="2.5" fill="none"/>
+      <path d="M45 60 L55 70 L65 60 M55 50 L55 70" stroke="#00D4FF" stroke-width="2.5" stroke-linecap="round"/>
+      <text x="175" y="50" font-family="system-ui" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">MCP Server</text>
+      <text x="175" y="75" font-family="system-ui" font-size="12" fill="#AAAAAA" text-anchor="middle">Auth + Payment validation</text>
+      <text x="175" y="100" font-family="system-ui" font-size="11" fill="#00D4FF" text-anchor="middle">mcp.cronos402.dev</text>
+    </g>
+
+    <!-- OpenAPI -->
+    <g transform="translate(1000, 480)">
+      <rect x="0" y="0" width="280" height="120" rx="16" fill="url(#cardGradient)" stroke="rgba(255,255,255,0.2)" stroke-width="1.5"/>
+      <rect x="25" y="40" width="25" height="40" rx="4" stroke="#00D4FF" stroke-width="2" fill="none"/>
+      <path d="M50 60 L65 60" stroke="#00D4FF" stroke-width="2" marker-end="url(#arrow)"/>
+      <circle cx="80" cy="60" r="15" stroke="#00D4FF" stroke-width="2" fill="none"/>
+      <text x="175" y="50" font-family="system-ui" font-size="18" font-weight="600" fill="#FFFFFF" text-anchor="middle">OpenAPI</text>
+      <text x="175" y="75" font-family="system-ui" font-size="12" fill="#AAAAAA" text-anchor="middle">REST to MCP converter</text>
+      <text x="175" y="100" font-family="system-ui" font-size="11" fill="#00D4FF" text-anchor="middle">openapi.cronos402.dev</text>
+    </g>
+
+    <!-- Horizontal connectors between core services -->
+    <path d="M400 540 L560 540" stroke="rgba(255,255,255,0.2)" stroke-width="1.5" stroke-dasharray="6 4"/>
+    <path d="M840 540 L1000 540" stroke="rgba(255,255,255,0.2)" stroke-width="1.5" stroke-dasharray="6 4"/>
+  </g>
+
+  <!-- Arrows: Core to Support -->
+  <path d="M700 600 L700 660" stroke="#00D4FF" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- ROW 4: Support Services (y=680) -->
+  <g id="support-row">
+    <!-- Support Services Label -->
+    <text x="800" y="660" font-family="system-ui" font-size="14" font-weight="600" fill="#AAAAAA" text-anchor="middle" letter-spacing="2">SUPPORT SERVICES</text>
+
+    <!-- Facilitator Proxy -->
+    <g transform="translate(340, 680)">
+      <rect x="0" y="0" width="280" height="100" rx="16" fill="url(#cardGradient)" stroke="rgba(255,255,255,0.15)" stroke-width="1"/>
+      <circle cx="50" cy="50" r="22" stroke="#00D4FF" stroke-width="2" fill="none"/>
+      <circle cx="50" cy="50" r="12" stroke="#00D4FF" stroke-width="1.5" fill="none"/>
+      <path d="M50 35 L50 65 M35 50 L65 50" stroke="#00D4FF" stroke-width="2"/>
+      <text x="170" y="40" font-family="system-ui" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="middle">Facilitator Proxy</text>
+      <text x="170" y="60" font-family="system-ui" font-size="12" fill="#AAAAAA" text-anchor="middle">Gasless USDC.e payments</text>
+      <text x="170" y="82" font-family="system-ui" font-size="10" fill="#00D4FF" text-anchor="middle">facilitator.cronos402.dev</text>
+    </g>
+
+    <!-- MCP Indexer -->
+    <g transform="translate(980, 680)">
+      <rect x="0" y="0" width="280" height="100" rx="16" fill="url(#cardGradient)" stroke="rgba(255,255,255,0.15)" stroke-width="1"/>
+      <circle cx="50" cy="50" r="22" stroke="#00D4FF" stroke-width="2" fill="none"/>
+      <path d="M38 40 L62 40 M35 50 L65 50 M38 60 L62 60" stroke="#00D4FF" stroke-width="2" stroke-linecap="round"/>
+      <text x="170" y="40" font-family="system-ui" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="middle">MCP Indexer</text>
+      <text x="170" y="60" font-family="system-ui" font-size="12" fill="#AAAAAA" text-anchor="middle">Discovery + Analytics</text>
+      <text x="170" y="82" font-family="system-ui" font-size="10" fill="#00D4FF" text-anchor="middle">indexer.cronos402.dev</text>
+    </g>
+
+    <!-- Dashed connectors to core -->
+    <path d="M480 680 L640 600" stroke="rgba(255,255,255,0.2)" stroke-width="1.5" stroke-dasharray="6 4"/>
+    <path d="M1120 680 L760 600" stroke="rgba(255,255,255,0.2)" stroke-width="1.5" stroke-dasharray="6 4"/>
+  </g>
+
+  <!-- ROW 5: Blockchain (y=830) -->
+  <g id="blockchain-row">
+    <g transform="translate(800, 830)">
+      <rect x="-380" y="0" width="760" height="50" rx="12" fill="rgba(0,212,255,0.15)" stroke="#00D4FF" stroke-width="2"/>
+
+      <!-- Cronos logo -->
+      <g transform="translate(-350, 10) scale(0.7)">
+        <path d="M20 2L36.5 11V29L20 38L3.5 29V11L20 2ZM31 25.5V14.5L20 9L9 14.5V25.5L20 31L31 25.5Z" fill="#00D4FF"/>
+      </g>
+
+      <text x="0" y="32" font-family="system-ui" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">Cronos Blockchain</text>
+      <text x="-250" y="32" font-family="system-ui" font-size="12" fill="#AAAAAA">USDC.e (gasless)</text>
+      <text x="280" y="32" font-family="system-ui" font-size="12" fill="#AAAAAA">Native CRO</text>
+    </g>
+
+    <!-- Arrows to blockchain -->
+    <path d="M480 780 L560 830" stroke="#00D4FF" stroke-width="2" marker-end="url(#arrow)"/>
+    <path d="M1120 780 L1040 830" stroke="#00D4FF" stroke-width="2" marker-end="url(#arrow)"/>
+  </g>
+
+  <!-- Logo: Top Right -->
+  <g transform="translate(1520, 40) scale(0.8)">
+    <rect x="-4" y="-4" width="52" height="52" rx="10" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+    <path d="M20 2L36.5 11V29L20 38L3.5 29V11L20 2ZM31 25.5V14.5L20 9L9 14.5V25.5L20 31L31 25.5Z" fill="#FFFFFF"/>
+    <path d="M26.5 23.5L20 27L13.5 23.5V16.5L20 13L26.5 16.5L22.5 18.8L20 17.4L16.5 19.4V20.6L20 22.6L22.5 21.2L26.5 23.5Z" fill="#FFFFFF"/>
+    <path d="M28 16.5L32 20L28 23.5" stroke="#00D4FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Logo: Bottom Left -->
+  <g transform="translate(40, 820) scale(0.8)">
+    <rect x="-4" y="-4" width="52" height="52" rx="10" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+    <path d="M20 2L36.5 11V29L20 38L3.5 29V11L20 2ZM31 25.5V14.5L20 9L9 14.5V25.5L20 31L31 25.5Z" fill="#FFFFFF"/>
+    <path d="M26.5 23.5L20 27L13.5 23.5V16.5L20 13L26.5 16.5L22.5 18.8L20 17.4L16.5 19.4V20.6L20 22.6L22.5 21.2L26.5 23.5Z" fill="#FFFFFF"/>
+    <path d="M28 16.5L32 20L28 23.5" stroke="#00D4FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Flow Labels -->
+  <text x="420" y="275" font-family="system-ui" font-size="12" fill="#00D4FF" text-anchor="middle">build</text>
+  <text x="1180" y="275" font-family="system-ui" font-size="12" fill="#00D4FF" text-anchor="middle">pay</text>
+</svg>
